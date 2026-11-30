@@ -101,3 +101,7 @@ Erreur : aucun compte trouvé pour Bob
 Votre choix : 0
 Au revoir !
 ```
+
+## Solution
+
+➡️ La solution se trouve dans [Solution - Guichet bancaire](Solution%20-%20Guichet%20bancaire.md).
