@@ -8,7 +8,7 @@
 - Prévoir des **valeurs par défaut** pour que l'application fonctionne toujours.
 - Choisir où ranger le fichier de paramètres.
 
-> 📋 **Prérequis** : les fiches 9.1 à 9.5, en particulier les dictionnaires en JSON ([9.5](9.5%20-%20Les%20dictionnaires%20en%20JSON.md)).
+> 📋 **Prérequis** : les fiches 9.1 à 9.5 du Cours 09, en particulier les dictionnaires en JSON ([9.5](../Cours%2009/9.5%20-%20Les%20dictionnaires%20en%20JSON.md)).
 
 ## 1. Principe
 
@@ -59,7 +59,7 @@ Le format `.ini` a cependant des limites : **toutes les valeurs sont des chaîne
 
 ## 3. La façon moderne : un fichier JSON
 
-Aujourd'hui, la plupart des applications utilisent **JSON** (voir la fiche [Module json](../Outils/Fichiers%20JSON%20-%20Module%20json.md)). C'est le cas de VS Code : ouvre la palette de commandes (`Ctrl+Maj+P`) et tape *Preferences: Open User Settings (JSON)* pour voir ton propre fichier `settings.json`!
+Aujourd'hui, la plupart des applications utilisent **JSON** (voir la fiche [Module json](Fichiers%20JSON%20-%20Module%20json.md)). C'est le cas de VS Code : ouvre la palette de commandes (`Ctrl+Maj+P`) et tape *Preferences: Open User Settings (JSON)* pour voir ton propre fichier `settings.json`!
 
 Le même contenu, en JSON :
 
@@ -76,7 +76,7 @@ Avec JSON, `json.load()` lit directement `volume` comme un entier. Le format acc
 
 ## 4. Rappel : un objet JSON est un dictionnaire
 
-Comme on l'a vu en [9.5](9.5%20-%20Les%20dictionnaires%20en%20JSON.md), un objet JSON `{ }` est relu comme un dictionnaire par `json.load()`, avec ses types. C'est ce qui fait de JSON le format idéal pour des paramètres : chaque réglage a un **nom** (la clé), plutôt qu'une position dans une liste.
+Comme on l'a vu en [9.5](../Cours%2009/9.5%20-%20Les%20dictionnaires%20en%20JSON.md), un objet JSON `{ }` est relu comme un dictionnaire par `json.load()`, avec ses types. C'est ce qui fait de JSON le format idéal pour des paramètres : chaque réglage a un **nom** (la clé), plutôt qu'une position dans une liste.
 
 ## 5. Le patron complet
 
@@ -231,4 +231,4 @@ CHEMIN_PARAMETRES = DOSSIER_APP / "parametres.json"
 
 ## Exercices
 
-➡️ Des exercices d'application se trouvent dans [Exercices 9.6 - Sauvegarder les paramètres d'une application](Exercices/Exercices%209.6%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md) et [Solutions 9.6 - Sauvegarder les paramètres d'une application](Exercices/Solutions%209.6%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md).
+➡️ Des exercices d'application se trouvent dans [Exercices - Sauvegarder les paramètres d'une application](Exercices/Exercices%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md) et [Solutions - Sauvegarder les paramètres d'une application](Exercices/Solutions%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md).

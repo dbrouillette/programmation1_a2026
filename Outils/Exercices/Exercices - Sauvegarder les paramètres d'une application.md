@@ -1,6 +1,6 @@
-# Exercices — Sauvegarder les paramètres d'une application (fiche 9.6)
+# Exercices — Sauvegarder les paramètres d'une application
 
-> 📌 **À savoir** : pour tous les exercices, applique le patron de la fiche 9.6 : un dictionnaire `PARAMETRES_DEFAUT`, une fonction `charger_parametres()` et une fonction `sauvegarder_parametres()`. Ton application doit **toujours démarrer**, même si le fichier de paramètres est absent, invalide ou incomplet. Chaque saisie au clavier doit être validée.
+> 📌 **À savoir** : pour tous les exercices, applique le patron de la fiche [Sauvegarder les paramètres d'une application](../Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md) : un dictionnaire `PARAMETRES_DEFAUT`, une fonction `charger_parametres()` et une fonction `sauvegarder_parametres()`. Ton application doit **toujours démarrer**, même si le fichier de paramètres est absent, invalide ou incomplet. Chaque saisie au clavier doit être validée.
 
 ## 🟢 Exercice 1 : Facile
 
@@ -111,4 +111,4 @@ Ajoute une validation : chaque élément de `fichiers_recents` lu dans le fichie
 
 ## Solutions
 
-➡️ Les solutions se trouvent dans [Solutions 9.6 - Sauvegarder les paramètres d'une application](Solutions%209.6%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md).
+➡️ Les solutions se trouvent dans [Solutions - Sauvegarder les paramètres d'une application](Solutions%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md).

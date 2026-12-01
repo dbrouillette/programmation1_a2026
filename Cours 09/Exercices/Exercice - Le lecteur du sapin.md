@@ -112,7 +112,7 @@ Complète `charger_bibliotheque(chemin)` : elle **renvoie** la liste des chanson
 
 ## Partie 5 — Les paramètres du lecteur
 
-On veut que le lecteur se souvienne de ses réglages d'une exécution à l'autre, dans `parametres.json`, avec le patron de la fiche 9.6 :
+On veut que le lecteur se souvienne de ses réglages d'une exécution à l'autre, dans `parametres.json`, avec le patron de la fiche [Sauvegarder les paramètres d'une application](../../Outils/Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md) (coffre à outils) :
 
 ```python
 PARAMETRES_DEFAUT = {

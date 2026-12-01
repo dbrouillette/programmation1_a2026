@@ -116,16 +116,11 @@ Exemples :
 - [9.3 — Parcourir un dictionnaire](./Cours%2009/9.3%20-%20Parcourir%20un%20dictionnaire.md)
 - [9.4 — Listes de dictionnaires et données imbriquées](./Cours%2009/9.4%20-%20Listes%20de%20dictionnaires%20et%20donn%C3%A9es%20imbriqu%C3%A9es.md)
 - [9.5 — Les dictionnaires en JSON](./Cours%2009/9.5%20-%20Les%20dictionnaires%20en%20JSON.md)
-- [9.6 — Sauvegarder les paramètres d'une application](./Cours%2009/9.6%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md)
 
 Exercices :
 
 - [Exercices et solutions du Cours 09](./Cours%2009/Exercices/) — fichiers séparés par section.
 - [Exercice synthèse — Le lecteur du sapin](./Cours%2009/Exercices/Exercice%20-%20Le%20lecteur%20du%20sapin.md) — avec [fichiers de départ](./Cours%2009/Exercices/Le%20lecteur%20du%20sapin/)
-
-Exemples :
-
-- [Paramètres d'une application en JSON](./Cours%2009/Exemples/Paramètres%20JSON/parametres_app.py)
 
 ## Cours 10 — Les classes et les objets
 
@@ -157,6 +152,7 @@ Exemples :
 - [Module math](./Outils/Module%20math.md)
 - [Nombres aléatoires - Module random](./Outils/Nombres%20aléatoires%20-%20Module%20random.md)
 - [Raccourcis VS Code](./Outils/Raccourcis%20VS%20Code.md)
+- [Sauvegarder les paramètres d'une application](./Outils/Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md) — [exercices](./Outils/Exercices/Exercices%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md), [solutions](./Outils/Exercices/Solutions%20-%20Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md), [exemple](./Outils/Exemples/Param%C3%A8tres%20JSON/parametres_app.py)
 
 ---
 

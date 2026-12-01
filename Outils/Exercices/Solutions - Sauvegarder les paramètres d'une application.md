@@ -1,4 +1,4 @@
-# Solutions — Sauvegarder les paramètres d'une application (fiche 9.6)
+# Solutions — Sauvegarder les paramètres d'une application
 
 ## 🟢 Exercice 1 : Facile
 
@@ -36,7 +36,7 @@ PARAMETRES_DEFAUT = {
 }
 ```
 
-c. La fonction `charger_parametres()` de la fiche 9.6 compare le type de chaque valeur lue avec le type de la valeur par défaut. Avec `"5"` (une chaîne) comme valeur par défaut, un `"volume": 7` correct dans le fichier serait **refusé** (un `int` n'est pas une `str`), alors qu'un `"volume": "fort"` serait **accepté**. Le programme devrait en plus convertir le volume avec `int()` à chaque utilisation. Le type de la valeur par défaut sert de **référence** : il doit être le bon.
+c. La fonction `charger_parametres()` de la fiche compare le type de chaque valeur lue avec le type de la valeur par défaut. Avec `"5"` (une chaîne) comme valeur par défaut, un `"volume": 7` correct dans le fichier serait **refusé** (un `int` n'est pas une `str`), alors qu'un `"volume": "fort"` serait **accepté**. Le programme devrait en plus convertir le volume avec `int()` à chaque utilisation. Le type de la valeur par défaut sert de **référence** : il doit être le bon.
 
 ## 🟡 Exercice 2 : Moyen
 
