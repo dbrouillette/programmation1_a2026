@@ -6,6 +6,7 @@
 - Écrire un fichier CSV avec `csv.writer`.
 - Comprendre pourquoi on ouvre un fichier CSV avec `newline=""`.
 - Lire et écrire des CSV à la française (point-virgule).
+- Lire et écrire des CSV avec des dictionnaires : `csv.DictReader` et `csv.DictWriter`.
 
 ## 1. Principe
 
@@ -129,9 +130,103 @@ ecrivain = csv.writer(fichier, delimiter=";")
 
 Pour un fichier exporté par Excel, l'encodage `"utf-8-sig"` (voir [8.6, section 6](../Cours%2008/8.6%20-%20Les%20fichiers%20CSV%20à%20la%20main.md)) évite d'avoir un caractère invisible au début du premier en-tête. En **écriture**, `"utf-8-sig"` aide aussi Excel à afficher correctement les accents.
 
-## 6. Pour aller plus loin : `csv.DictReader`
+## 6. Le module `csv` et les dictionnaires
 
-> 📋 Le module `csv` offre aussi `csv.DictReader` et `csv.DictWriter`, qui permettent d'accéder aux colonnes **par leur nom** (`rangee["prix"]`) plutôt que par un index (`rangee[2]`). Ils utilisent les **dictionnaires**, que nous verrons au cours 9.
+Avec `csv.reader`, on accède aux colonnes **par leur position** (`champs[2]`). Il faut donc se rappeler que `2` veut dire « prix ». Les classes `csv.DictReader` et `csv.DictWriter` utilisent plutôt des **dictionnaires** (cours 9) : on accède aux colonnes **par leur nom** (`rangee["prix"]`), et le code se lit beaucoup mieux.
+
+### Lire : `csv.DictReader`
+
+Syntaxe :
+
+```python
+lecteur = csv.DictReader(fichier)
+```
+
+- La **première rangée** du fichier est utilisée comme noms de colonnes : pas besoin de `next()`.
+- Chaque rangée lue est un **dictionnaire** : `{"produit": ..., "categorie": ..., "prix": ..., "stock": ...}`.
+
+Exemple :
+
+```python
+import csv
+
+with open("menu.csv", "r", encoding="utf-8", newline="") as fichier:
+    lecteur = csv.DictReader(fichier)
+    for rangee in lecteur:
+        print(rangee["produit"], "-", rangee["prix"])
+```
+
+```text
+Café filtre - 2.25
+Latté - 4.50
+Muffin, bleuets - 3.50
+...
+```
+
+> ⚠️ Comme avec `csv.reader`, les valeurs sont **toujours des chaînes** : `rangee["prix"]` vaut `"2.25"`, pas `2.25`. On convertit soi-même : `float(rangee["prix"])`.
+
+Pour obtenir une **liste de dictionnaires** (un dictionnaire par produit) :
+
+```python
+def charger_menu(nom_fichier):
+    """Renvoie une liste de dictionnaires, un par produit."""
+    menu = []
+    with open(nom_fichier, "r", encoding="utf-8", newline="") as fichier:
+        for rangee in csv.DictReader(fichier):
+            rangee["prix"] = float(rangee["prix"])
+            rangee["stock"] = int(rangee["stock"])
+            menu.append(rangee)
+    return menu
+```
+
+### Écrire : `csv.DictWriter`
+
+Syntaxe :
+
+```python
+ecrivain = csv.DictWriter(fichier, fieldnames=["col1", "col2", ...])
+ecrivain.writeheader()          # écrit l'en-tête (les fieldnames)
+ecrivain.writerow(dictionnaire)   # une rangée
+ecrivain.writerows(liste_de_dictionnaires)   # toutes les rangées
+```
+
+- `fieldnames` est **obligatoire** : c'est la liste des noms de colonnes, **dans l'ordre** où elles apparaîtront dans le fichier.
+- Contrairement à `DictReader`, l'en-tête n'est **pas** écrit automatiquement : il faut appeler `writeheader()`.
+
+Exemple :
+
+```python
+import csv
+
+menu = [
+    {"produit": "Café filtre", "categorie": "boisson", "prix": 2.25, "stock": 40},
+    {"produit": "Muffin, bleuets", "categorie": "patisserie", "prix": 3.50, "stock": 8},
+]
+
+with open("menu_copie.csv", "w", encoding="utf-8", newline="") as fichier:
+    ecrivain = csv.DictWriter(fichier, fieldnames=["produit", "categorie", "prix", "stock"])
+    ecrivain.writeheader()
+    ecrivain.writerows(menu)
+```
+
+```text
+produit,categorie,prix,stock
+Café filtre,boisson,2.25,40
+"Muffin, bleuets",patisserie,3.5,8
+```
+
+> ⚠️ Chaque dictionnaire doit avoir **exactement** les clés de `fieldnames` :
+>
+> - une clé **en trop** provoque une `ValueError`;
+> - une clé **manquante** laisse simplement la cellule vide.
+
+### Quand utiliser `Dict…` plutôt que `reader`/`writer`?
+
+| | `reader` / `writer` | `DictReader` / `DictWriter` |
+| --- | --- | --- |
+| Accès à une colonne | Par index : `champs[2]` | Par nom : `rangee["prix"]` |
+| En-tête | À sauter avec `next()` / à écrire avec `writerow()` | Lu automatiquement / `writeheader()` |
+| Structure en mémoire | Liste 2D | Liste de dictionnaires |
 
 ## 7. À la main ou avec le module?
 
@@ -153,6 +248,8 @@ Pour un fichier exporté par Excel, l'encodage `"utf-8-sig"` (voir [8.6, section
 - `csv.writer(fichier)` écrit avec `writerow()` (une rangée) ou `writerows()` (une liste 2D).
 - Les champs lus sont toujours des chaînes : on convertit soi-même.
 - `delimiter=";"` permet de lire et d'écrire les CSV d'Excel en français.
+- `csv.DictReader(fichier)` donne un dictionnaire par rangée (l'en-tête sert de clés).
+- `csv.DictWriter(fichier, fieldnames=[...])` écrit des dictionnaires : appeler `writeheader()` pour l'en-tête, puis `writerow()` ou `writerows()`.
 
 ## 📚 Documentation officielle
 
