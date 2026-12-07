@@ -206,7 +206,7 @@ print(liste)            # [1, 2.5, True, None]
 | Conserver les types (nombres, booléens) sans conversion | JSON |
 | Des données imbriquées (une liste qui contient des listes de longueurs variables) | JSON |
 | Échanger avec un site Web ou une API | JSON |
-| Les paramètres d'une application | JSON, avec des dictionnaires (cours 9) |
+| Les paramètres d'une application | JSON, avec des dictionnaires (voir la fiche [Sauvegarder les paramètres d'une application](Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md)) |
 
 ## En résumé
 

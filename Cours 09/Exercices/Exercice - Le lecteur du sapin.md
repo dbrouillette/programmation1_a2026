@@ -1,6 +1,6 @@
 # Exercice — Le lecteur du sapin 🎄
 
-**Thèmes couverts :** fonctions et modèle à 2 fichiers (Cours 07), fichiers JSON (Cours 08), dictionnaires, parcours, patron compteur, listes de dictionnaires et paramètres d'application (Cours 09).
+**Thèmes couverts :** fonctions et modèle à 2 fichiers (Cours 07), fichiers JSON (Cours 08), dictionnaires, parcours, patron compteur et listes de dictionnaires (Cours 09), et la fiche Outils [Sauvegarder les paramètres d'une application](../../Outils/Sauvegarder%20les%20param%C3%A8tres%20d%27une%20application.md).
 
 > 🎯 **Exercice synthèse** : cet exercice construit le **lecteur** du spectacle de Noël : il joue les chansons en simulant le son et les lumières du sapin.
 
