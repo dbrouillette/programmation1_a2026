@@ -13,22 +13,22 @@
 
 ## Table des matières
 
-1. [Les bases : variables, calculs et affichage](#1-les-bases--variables-calculs-et-affichage) (Cours 02 et 03)
-2. [Les conditions](#2-les-conditions) (Cours 03 et 04)
-3. [La boucle `while` et la validation](#3-la-boucle-while-et-la-validation) (Cours 05)
-4. [La boucle `for` et les listes](#4-la-boucle-for-et-les-listes) (Cours 06)
-5. [Les boucles imbriquées et les listes 2D](#5-les-boucles-imbriquées-et-les-listes-2d) (Cours 06)
-6. [Les fonctions et la structure d'un programme](#6-les-fonctions-et-la-structure-dun-programme) (Cours 07)
-7. [Les fichiers texte et CSV](#7-les-fichiers-texte-et-csv) (Cours 08)
-8. [Les dictionnaires](#8-les-dictionnaires) (Cours 09)
-9. [Les listes de dictionnaires, CSV et JSON](#9-les-listes-de-dictionnaires-csv-et-json) (Cours 08 et 09)
+1. [Les bases : variables, calculs et affichage](#1-les-bases--variables-calculs-et-affichage) (Cours [02](../Cours%2002) et [03](../Cours%2003))
+2. [Les conditions](#2-les-conditions) (Cours [03](../Cours%2003) et [04](../Cours%2004))
+3. [La boucle `while` et la validation](#3-la-boucle-while-et-la-validation) (Cours [05](../Cours%2005))
+4. [La boucle `for` et les listes](#4-la-boucle-for-et-les-listes) (Cours [06](../Cours%2006))
+5. [Les boucles imbriquées et les listes 2D](#5-les-boucles-imbriquées-et-les-listes-2d) (Cours [06](../Cours%2006))
+6. [Les fonctions et la structure d'un programme](#6-les-fonctions-et-la-structure-dun-programme) (Cours [07](../Cours%2007))
+7. [Les fichiers texte et CSV](#7-les-fichiers-texte-et-csv) (Cours [08](../Cours%2008))
+8. [Les dictionnaires](#8-les-dictionnaires) (Cours [09](../Cours%2009))
+9. [Les listes de dictionnaires, CSV et JSON](#9-les-listes-de-dictionnaires-csv-et-json) (Cours [08](../Cours%2008) et [09](../Cours%2009))
 10. [Le plat principal : un programme complet](#10-le-plat-principal--un-programme-complet) (tout ensemble)
 
 ---
 
 ## 1. Les bases : variables, calculs et affichage
 
-### R1 — Lire un nombre et calculer *(fiches 2.2, 3.1)*
+### R1 — Lire un nombre et calculer *(fiches [2.2](../Cours%2002/2.2%20-%20Variables.md), [3.1](../Cours%2003/3.1%20-%20Entr%C3%A9es%20en%20console.md))*
 
 **Quand** : on demande une valeur à l'utilisateur pour faire un calcul.
 
@@ -41,7 +41,7 @@ print(f"L'aire est de {aire:.2f} m²")
 
 > ⚠️ `input()` renvoie **toujours** une chaîne (`str`). Sans `int()` ou `float()`, `"3" * 2` donne `"33"`, pas `6`.
 
-### R2 — Utiliser des constantes *(fiche 2.3)*
+### R2 — Utiliser des constantes *(fiche [2.3](../Cours%2002/2.3%20-%20Constantes.md))*
 
 **Quand** : une valeur fixe revient plusieurs fois (taux, limite, nom de fichier).
 
@@ -58,7 +58,7 @@ print(f"Total : {total:.2f}$")      # Total : 23.00$
 
 > 💡 Si le taux change, on le modifie **à un seul endroit**. Les constantes s'écrivent en `MAJUSCULES` et se placent au début du programme.
 
-### R3 — Division entière et modulo : convertir des secondes *(fiche 2.4)*
+### R3 — Division entière et modulo : convertir des secondes *(fiche [2.4](../Cours%2002/2.4%20-%20Op%C3%A9rateurs%20arithm%C3%A9tiques.md))*
 
 **Quand** : on découpe une quantité en unités (heures/minutes, dollars/cents, boîtes pleines/restes).
 
@@ -77,7 +77,7 @@ print(f"{heures} h {minutes:02d} min {secondes:02d} s")    # 1 h 02 min 05 s
 | `%` | le reste | `7 % 2` → `1` |
 | `**` | la puissance | `2 ** 3` → `8` |
 
-### R4 — Tester la parité et faire un cycle avec `%` *(fiche 2.4)*
+### R4 — Tester la parité et faire un cycle avec `%` *(fiche [2.4](../Cours%2002/2.4%20-%20Op%C3%A9rateurs%20arithm%C3%A9tiques.md))*
 
 ```python
 nombre = 14
@@ -91,7 +91,7 @@ dans_10_jours = (aujourd_hui + 10) % 7       # 1 → mardi
 print(JOURS[dans_10_jours])
 ```
 
-### R5 — Compteur et accumulateur *(fiche 2.5)*
+### R5 — Compteur et accumulateur *(fiche [2.5](../Cours%2002/2.5%20-%20Op%C3%A9rateurs%20d%27assignation.md))*
 
 ```python
 compteur = 0          # combien de fois?
@@ -103,7 +103,7 @@ total += 12.50
 
 > ⚠️ Python n'a pas de `++` ni de `--`.
 
-### R6 — Afficher un tableau aligné avec les f-strings *(fiche 3.3)*
+### R6 — Afficher un tableau aligné avec les f-strings *(fiche [3.3](../Cours%2003/3.3%20-%20Sorties%20en%20console%20-%20formatage%20avanc%C3%A9.md))*
 
 **Quand** : on affiche une facture, un inventaire, un relevé de notes.
 
@@ -135,7 +135,7 @@ Total                    12.25
 | `:03d` | zéros devant | `f"{7:03d}"` → `'007'` |
 | `{x=}` | nom et valeur (déboguer) | `f"{x=}"` → `'x=5'` |
 
-### R7 — `print()` avec `sep` et `end` *(fiche 3.2)*
+### R7 — `print()` avec `sep` et `end` *(fiche [3.2](../Cours%2003/3.2%20-%20Sorties%20en%20console.md))*
 
 ```python
 print("2026", "12", "07", sep="-")    # 2026-12-07
@@ -147,7 +147,7 @@ print("...")                          # Chargement...
 
 ## 2. Les conditions
 
-### R8 — Tester un intervalle *(fiches 3.4, 4.5)*
+### R8 — Tester un intervalle *(fiches [3.4](../Cours%2003/3.4%20-%20Op%C3%A9rateurs%20relationnels%20et%20logiques.md), [4.5](../Cours%2004/4.5%20-%20Erreurs%20et%20bonnes%20pratiques.md))*
 
 ```python
 note = 78
@@ -159,7 +159,7 @@ if age < 0 or age > 120:
     print("Âge impossible")
 ```
 
-### R9 — Choisir parmi plusieurs cas : `if` / `elif` / `else` *(fiche 4.2)*
+### R9 — Choisir parmi plusieurs cas : `if` / `elif` / `else` *(fiche [4.2](../Cours%2004/4.2%20-%20Les%20conditions%20encha%C3%AEn%C3%A9es.md))*
 
 **Quand** : une seule réponse parmi plusieurs plages de valeurs.
 
@@ -180,7 +180,7 @@ print(f"Cote : {lettre}")              # Cote : B
 
 > ⚠️ L'**ordre** compte : Python s'arrête à la **première** condition vraie. Si on testait `note >= 60` en premier, 82 donnerait « D ».
 
-### R10 — Comparer une variable à des valeurs précises : `match` / `case` *(fiche 4.2)*
+### R10 — Comparer une variable à des valeurs précises : `match` / `case` *(fiche [4.2](../Cours%2004/4.2%20-%20Les%20conditions%20encha%C3%AEn%C3%A9es.md))*
 
 ```python
 choix = input("Votre choix : ").strip()
@@ -195,7 +195,7 @@ match choix:
         print("Choix invalide")
 ```
 
-### R11 — Une valeur selon une condition : l'opérateur ternaire *(fiche 4.4)*
+### R11 — Une valeur selon une condition : l'opérateur ternaire *(fiche [4.4](../Cours%2004/4.4%20-%20L%27op%C3%A9rateur%20ternaire.md))*
 
 ```python
 quantite = 3
@@ -205,7 +205,7 @@ print(f"{quantite} {mot}")             # 3 articles
 
 > 💡 Réservé aux conditions **simples**. On n'imbrique jamais deux ternaires.
 
-### R12 — Comparer des nombres réels *(fiches 3.4, 4.5)*
+### R12 — Comparer des nombres réels *(fiches [3.4](../Cours%2003/3.4%20-%20Op%C3%A9rateurs%20relationnels%20et%20logiques.md), [4.5](../Cours%2004/4.5%20-%20Erreurs%20et%20bonnes%20pratiques.md))*
 
 ```python
 import math
@@ -215,7 +215,7 @@ if math.isclose(total, 0.3):           # jamais total == 0.3
     print("Égal")
 ```
 
-### R13 — Tester un booléen *(fiche 4.5)*
+### R13 — Tester un booléen *(fiche [4.5](../Cours%2004/4.5%20-%20Erreurs%20et%20bonnes%20pratiques.md))*
 
 ```python
 est_membre = True
@@ -229,7 +229,7 @@ if not est_membre:
 
 ## 3. La boucle `while` et la validation
 
-### R14 — Répéter tant qu'une condition est vraie *(fiche 5.1)*
+### R14 — Répéter tant qu'une condition est vraie *(fiche [5.1](../Cours%2005/5.1%20-%20La%20boucle%20while.md))*
 
 ```python
 solde = 100
@@ -242,7 +242,7 @@ print(f"Le solde double en {mois} mois")
 
 > ⚠️ La condition doit finir par devenir fausse : sinon, la boucle est **infinie**.
 
-### R15 — Accumuler jusqu'à une valeur sentinelle *(fiches 5.1, 6.2)*
+### R15 — Accumuler jusqu'à une valeur sentinelle *(fiches [5.1](../Cours%2005/5.1%20-%20La%20boucle%20while.md), [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 **Quand** : on ne sait pas d'avance combien de valeurs l'utilisateur va entrer.
 
@@ -261,7 +261,7 @@ else:
     print("Aucune note entrée.")
 ```
 
-### R16 — Un menu qui se répète *(fiche 5.1)*
+### R16 — Un menu qui se répète *(fiche [5.1](../Cours%2005/5.1%20-%20La%20boucle%20while.md))*
 
 ```python
 continuer = True
@@ -278,7 +278,7 @@ while continuer:
 print("Au revoir!")
 ```
 
-### R17 — Valider un entier *(fiche 5.3)*
+### R17 — Valider un entier *(fiche [5.3](../Cours%2005/5.3%20-%20La%20validation%20de%20donn%C3%A9es.md))*
 
 Toutes les recettes de validation suivent **le même moule** : un drapeau `valide`, une boucle `while not valide:` et un `try` / `except` quand une conversion peut échouer.
 
@@ -292,7 +292,7 @@ while not valide:
         print("Ce n'est pas un nombre entier.")
 ```
 
-### R18 — Valider un nombre réel dans un intervalle *(fiche 5.3)*
+### R18 — Valider un nombre réel dans un intervalle *(fiche [5.3](../Cours%2005/5.3%20-%20La%20validation%20de%20donn%C3%A9es.md))*
 
 ```python
 valide = False
@@ -307,7 +307,7 @@ while not valide:
         print("Ce n'est pas un nombre.")
 ```
 
-### R19 — Valider une chaîne non vide *(fiche 5.3)*
+### R19 — Valider une chaîne non vide *(fiche [5.3](../Cours%2005/5.3%20-%20La%20validation%20de%20donn%C3%A9es.md))*
 
 ```python
 nom = input("Nom : ").strip()
@@ -316,7 +316,7 @@ while nom == "":                       # pas de try : rien à convertir
     nom = input("Nom : ").strip()
 ```
 
-### R20 — Valider un choix parmi plusieurs *(fiche 5.3)*
+### R20 — Valider un choix parmi plusieurs *(fiche [5.3](../Cours%2005/5.3%20-%20La%20validation%20de%20donn%C3%A9es.md))*
 
 ```python
 CHOIX_VALIDES = ("o", "n")
@@ -330,7 +330,7 @@ while reponse not in CHOIX_VALIDES:
 
 ## 4. La boucle `for` et les listes
 
-### R21 — Répéter n fois, compter de 1 à n *(fiche 6.1)*
+### R21 — Répéter n fois, compter de 1 à n *(fiche [6.1](../Cours%2006/6.1%20-%20La%20boucle%20for.md))*
 
 ```python
 for i in range(1, 6):                  # 1, 2, 3, 4, 5 (la fin est EXCLUE)
@@ -343,7 +343,7 @@ for i in range(10, 0, -2):             # 10, 8, 6, 4, 2
     print(i, end=" ")
 ```
 
-### R22 — Parcourir une chaîne : compter et construire *(fiche 6.1)*
+### R22 — Parcourir une chaîne : compter et construire *(fiche [6.1](../Cours%2006/6.1%20-%20La%20boucle%20for.md))*
 
 ```python
 mot = "programmation"
@@ -360,7 +360,7 @@ for lettre in mot:
 print(inverse)                         # noitammargorp
 ```
 
-### R23 — Créer et modifier une liste *(fiche 6.2)*
+### R23 — Créer et modifier une liste *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 fruits = ["pomme", "banane"]
@@ -373,7 +373,7 @@ print(fruits[0], fruits[-1])           # fraise banane
 print(fruits[0:2])                     # ['fraise', 'poire']
 ```
 
-### R24 — Retirer un élément sans planter *(fiche 6.2)*
+### R24 — Retirer un élément sans planter *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 fruits = ["pomme", "banane", "kiwi"]
@@ -384,7 +384,7 @@ else:
     print(f"{a_retirer} n'est pas dans la liste")
 ```
 
-### R25 — Construire une liste dans une boucle *(fiche 6.2)*
+### R25 — Construire une liste dans une boucle *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 notes = []                             # 1) liste vide AVANT la boucle
@@ -394,7 +394,7 @@ for i in range(3):
 print(notes)
 ```
 
-### R26 — Somme, moyenne, maximum, minimum *(fiches 6.1, 6.2)*
+### R26 — Somme, moyenne, maximum, minimum *(fiches [6.1](../Cours%2006/6.1%20-%20La%20boucle%20for.md), [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 notes = [78, 92, 65, 88]
@@ -412,7 +412,7 @@ for note in notes:
 print(plus_grande)                     # 92
 ```
 
-### R27 — Filtrer et transformer *(fiche 6.2)*
+### R27 — Filtrer et transformer *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 notes = [78, 92, 55, 88, 43]
@@ -430,7 +430,7 @@ print(reussites)                       # [78, 92, 88]
 print(bonifiees)                       # [83, 97, 60, 93, 48]
 ```
 
-### R28 — Rechercher la position d'un élément *(fiche 6.2)*
+### R28 — Rechercher la position d'un élément *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 noms = ["Léa", "Noah", "Zoé"]
@@ -443,7 +443,7 @@ for i in range(len(noms)):
 print(position)                        # 1
 ```
 
-### R29 — Deux listes associées par leur index *(fiche 6.2)*
+### R29 — Deux listes associées par leur index *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 produits = ["Café", "Thé", "Muffin"]
@@ -455,7 +455,7 @@ for i in range(len(produits)):
 
 > 💡 Au Cours 09, un **dictionnaire** ou une **liste de dictionnaires** remplace souvent ces listes parallèles (recettes R48 et R53).
 
-### R30 — Copier une liste, trier une liste *(fiche 6.2)*
+### R30 — Copier une liste, trier une liste *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 notes = [78, 92, 65]
@@ -465,7 +465,7 @@ triees = sorted(notes, reverse=True)   # renvoie une NOUVELLE liste triée
 print(notes, copie, triees)            # [78, 92, 65] [65, 78, 92] [92, 78, 65]
 ```
 
-### R31 — Une pile et une file *(fiche 6.2)*
+### R31 — Une pile et une file *(fiche [6.2](../Cours%2006/6.2%20-%20Les%20listes.md))*
 
 ```python
 pile = []                              # LIFO : dernier arrivé, premier sorti
@@ -483,7 +483,7 @@ print(file.pop(0))                     # A
 
 ## 5. Les boucles imbriquées et les listes 2D
 
-### R32 — Afficher une grille *(fiche 6.3)*
+### R32 — Afficher une grille *(fiche [6.3](../Cours%2006/6.3%20-%20Les%20boucles%20for%20imbriqu%C3%A9es.md))*
 
 ```python
 for ligne in range(1, 4):
@@ -498,7 +498,7 @@ for ligne in range(1, 4):
    3   6   9  12  15
 ```
 
-### R33 — Toutes les paires d'une liste, détecter un doublon *(fiche 6.3)*
+### R33 — Toutes les paires d'une liste, détecter un doublon *(fiche [6.3](../Cours%2006/6.3%20-%20Les%20boucles%20for%20imbriqu%C3%A9es.md))*
 
 ```python
 nombres = [4, 8, 15, 8, 23]
@@ -510,7 +510,7 @@ for i in range(len(nombres)):
 print(f"Doublon : {doublon}")                      # Doublon : True
 ```
 
-### R34 — Construire et parcourir une liste 2D *(fiche 6.3)*
+### R34 — Construire et parcourir une liste 2D *(fiche [6.3](../Cours%2006/6.3%20-%20Les%20boucles%20for%20imbriqu%C3%A9es.md))*
 
 ```python
 # Les notes de 3 étudiants à 2 examens : une rangée par étudiant
@@ -543,7 +543,7 @@ for _ in range(3):
 
 > ⚠️ Jamais `[[0] * 4] * 3` : les 3 rangées seraient **la même** liste.
 
-### R35 — Quitter deux boucles avec un drapeau *(fiche 6.3)*
+### R35 — Quitter deux boucles avec un drapeau *(fiche [6.3](../Cours%2006/6.3%20-%20Les%20boucles%20for%20imbriqu%C3%A9es.md))*
 
 ```python
 grille = [[1, 2], [3, 4], [5, 6]]
@@ -563,7 +563,7 @@ print(trouve)
 
 ## 6. Les fonctions et la structure d'un programme
 
-### R36 — Une fonction qui calcule et renvoie *(fiches 7.2 à 7.4, 7.7)*
+### R36 — Une fonction qui calcule et renvoie *(fiches [7.2](../Cours%2007/7.2%20-%20D%C3%A9finir%20et%20appeler%20une%20fonction.md) à [7.4](../Cours%2007/7.4%20-%20Renvoyer%20une%20valeur.md), [7.7](../Cours%2007/7.7%20-%20Documenter%20une%20fonction.md))*
 
 ```python
 def calculer_moyenne(notes):
@@ -586,7 +586,7 @@ print(f"{moyenne:.1f}")                # 78.3
 
 > 📌 **Afficher n'est pas renvoyer** : une fonction de calcul **renvoie** son résultat avec `return`; c'est le programme principal qui l'affiche.
 
-### R37 — Renvoyer plusieurs valeurs *(fiche 7.4)*
+### R37 — Renvoyer plusieurs valeurs *(fiche [7.4](../Cours%2007/7.4%20-%20Renvoyer%20une%20valeur.md))*
 
 ```python
 TAUX_TPS = 0.05
@@ -604,7 +604,7 @@ tps, tvq = calculer_taxes(100)
 print(f"TPS : {tps:.2f}$, TVQ : {tvq:.2f}$")      # TPS : 5.00$, TVQ : 9.98$
 ```
 
-### R38 — Une saisie validée dans une fonction, avec valeurs par défaut *(fiches 7.4, 7.6)*
+### R38 — Une saisie validée dans une fonction, avec valeurs par défaut *(fiches [7.4](../Cours%2007/7.4%20-%20Renvoyer%20une%20valeur.md), [7.6](../Cours%2007/7.6%20-%20Valeurs%20par%20d%C3%A9faut%20et%20arguments%20nomm%C3%A9s.md))*
 
 **Quand** : on demande souvent des entiers. On écrit la validation **une fois**.
 
@@ -631,7 +631,7 @@ annee = lire_entier("Année : ", minimum=2000, maximum=2030)       # arguments n
 
 > 💡 Les autres saisies (`lire_reel`, `lire_texte`, `lire_oui_non`, `lire_choix`) sont dans [`recettes.py`](Livre%20de%20recettes/recettes.py).
 
-### R39 — Une fonction qui reçoit une liste *(fiches 7.3, 7.5)*
+### R39 — Une fonction qui reçoit une liste *(fiches [7.3](../Cours%2007/7.3%20-%20Param%C3%A8tres%20et%20arguments.md), [7.5](../Cours%2007/7.5%20-%20La%20port%C3%A9e%20des%20variables.md))*
 
 ```python
 def ajouter_bonus(notes, bonus):
@@ -657,7 +657,7 @@ print(filtrer_reussites([40, 80]))     # [80]
 
 > 📌 Bonne pratique : les données **entrent par les paramètres** et **sortent par `return`**. Les variables créées dans une fonction sont **locales**.
 
-### R40 — Le programme type à 1 fichier *(fiche 7.8)*
+### R40 — Le programme type à 1 fichier *(fiche [7.8](../Cours%2007/7.8%20-%20Structurer%20un%20programme%20avec%20des%20fonctions.md))*
 
 ```python
 """Calcule la moyenne de notes entrées par l'utilisateur."""
@@ -690,7 +690,7 @@ def main():
 main()
 ```
 
-### R41 — Le programme à 2 fichiers : un module *(fiche 7.8)*
+### R41 — Le programme à 2 fichiers : un module *(fiche [7.8](../Cours%2007/7.8%20-%20Structurer%20un%20programme%20avec%20des%20fonctions.md))*
 
 ```python
 # utilitaires.py — les fonctions réutilisables
@@ -731,7 +731,7 @@ main()
 
 ## 7. Les fichiers texte et CSV
 
-### R42 — Le chemin d'un fichier placé à côté du programme *(fiche 8.5)*
+### R42 — Le chemin d'un fichier placé à côté du programme *(fiche [8.5](../Cours%2008/8.5%20-%20Sauvegarder%20et%20recharger%20une%20liste.md))*
 
 ```python
 from pathlib import Path
@@ -741,7 +741,7 @@ CHEMIN_NOTES = Path(__file__).parent / "notes.txt"
 
 > 💡 Un simple `"notes.txt"` est cherché dans le **dossier courant**, qui n'est pas toujours celui du programme. On évite aussi les chemins absolus (`C:\Users\...`).
 
-### R43 — Lire un fichier texte dans une liste *(fiches 8.1, 8.3)*
+### R43 — Lire un fichier texte dans une liste *(fiches [8.1](../Cours%2008/8.1%20-%20Ouvrir%20un%20fichier%20avec%20with.md), [8.3](../Cours%2008/8.3%20-%20Lire%20un%20fichier%20texte.md))*
 
 ```python
 def charger_lignes(chemin):
@@ -760,7 +760,7 @@ def charger_lignes(chemin):
 
 > 💡 Pour lire des **nombres**, on convertit chaque ligne : `nombres.append(float(ligne))`, dans un `try` / `except ValueError`.
 
-### R44 — Écrire et ajouter dans un fichier texte *(fiche 8.4)*
+### R44 — Écrire et ajouter dans un fichier texte *(fiche [8.4](../Cours%2008/8.4%20-%20%C3%89crire%20dans%20un%20fichier%20texte.md))*
 
 ```python
 def sauvegarder_lignes(chemin, lignes):
@@ -782,7 +782,7 @@ def ajouter_ligne(chemin, ligne):
 | `"w"` | **réécrire** au complet | il est créé |
 | `"a"` | ajouter à la fin | il est créé |
 
-### R45 — Le patron charger / sauvegarder *(fiche 8.5)*
+### R45 — Le patron charger / sauvegarder *(fiche [8.5](../Cours%2008/8.5%20-%20Sauvegarder%20et%20recharger%20une%20liste.md))*
 
 **Quand** : les données doivent survivre à la fermeture du programme.
 
@@ -794,7 +794,7 @@ def main():
     sauvegarder_lignes(CHEMIN_TACHES, taches)  # 3) sauvegarder après chaque changement
 ```
 
-### R46 — Charger un CSV à la main dans une liste 2D *(fiche 8.6)*
+### R46 — Charger un CSV à la main dans une liste 2D *(fiche [8.6](../Cours%2008/8.6%20-%20Les%20fichiers%20CSV%20%C3%A0%20la%20main.md))*
 
 ```text
 produit,prix,stock
@@ -821,7 +821,7 @@ def charger_produits(chemin):
     return produits
 ```
 
-### R47 — Sauvegarder une liste 2D en CSV à la main *(fiche 8.6)*
+### R47 — Sauvegarder une liste 2D en CSV à la main *(fiche [8.6](../Cours%2008/8.6%20-%20Les%20fichiers%20CSV%20%C3%A0%20la%20main.md))*
 
 ```python
 def sauvegarder_produits(chemin, produits):
@@ -839,7 +839,7 @@ def sauvegarder_produits(chemin, produits):
 
 ## 8. Les dictionnaires
 
-### R48 — Créer, lire, vérifier une clé *(fiche 9.1)*
+### R48 — Créer, lire, vérifier une clé *(fiche [9.1](../Cours%2009/9.1%20-%20Cr%C3%A9er%20et%20lire%20un%20dictionnaire.md))*
 
 ```python
 fruit = {"nom": "Pomme", "prix": 0.75, "quantite": 12}
@@ -852,7 +852,7 @@ if "prix" in fruit:                    # in cherche dans les CLÉS
 
 > ⚠️ `fruit["couleur"]` provoque une `KeyError` si la clé n'existe pas. Dans une f-string, utilise des guillemets **différents** pour la clé : `f"{fruit['prix']}"`.
 
-### R49 — Ajouter, modifier, supprimer *(fiche 9.2)*
+### R49 — Ajouter, modifier, supprimer *(fiche [9.2](../Cours%2009/9.2%20-%20Modifier%20un%20dictionnaire.md))*
 
 ```python
 fruit = {"nom": "Pomme", "prix": 0.75}
@@ -863,7 +863,7 @@ prix = fruit.pop("prix", 0)            # supprime et renvoie, sans erreur
 print(fruit, len(fruit))               # {'nom': 'Pomme'} 1
 ```
 
-### R50 — Parcourir un dictionnaire *(fiche 9.3)*
+### R50 — Parcourir un dictionnaire *(fiche [9.3](../Cours%2009/9.3%20-%20Parcourir%20un%20dictionnaire.md))*
 
 ```python
 stock = {"pommes": 12, "bananes": 6, "kiwis": 20}
@@ -876,7 +876,7 @@ plus_abondant = max(stock, key=stock.get)      # la CLÉ de la plus grande valeu
 print(total, plus_abondant)                    # 38 kiwis
 ```
 
-### R51 — Le patron compteur *(fiche 9.3)*
+### R51 — Le patron compteur *(fiche [9.3](../Cours%2009/9.3%20-%20Parcourir%20un%20dictionnaire.md))*
 
 **Quand** : compter combien de fois chaque valeur apparaît (mots, votes, notes, lettres).
 
@@ -898,7 +898,7 @@ for categorie, montant in ventes:
 print(totaux)                          # {'boisson': 6.75, 'patisserie': 3.5}
 ```
 
-### R52 — Trier un dictionnaire, en construire un à partir de listes *(fiche 9.3)*
+### R52 — Trier un dictionnaire, en construire un à partir de listes *(fiche [9.3](../Cours%2009/9.3%20-%20Parcourir%20un%20dictionnaire.md))*
 
 ```python
 stock = {"pommes": 12, "bananes": 6, "kiwis": 20}
@@ -924,7 +924,7 @@ print(menu)                            # {'Café': 2.25, 'Thé': 1.95}
 
 ## 9. Les listes de dictionnaires, CSV et JSON
 
-### R53 — Une liste de dictionnaires : chercher, filtrer, totaliser, trier *(fiche 9.4)*
+### R53 — Une liste de dictionnaires : chercher, filtrer, totaliser, trier *(fiche [9.4](../Cours%2009/9.4%20-%20Listes%20de%20dictionnaires%20et%20donn%C3%A9es%20imbriqu%C3%A9es.md))*
 
 **Quand** : un tableau de données où chaque rangée a des colonnes **nommées**.
 
@@ -961,7 +961,7 @@ par_prix = sorted(inventaire, key=lambda produit: produit["prix"])   # trier
 print(en_rupture, f"{valeur:.2f}$", par_prix[0]["nom"])  # ['Thé'] 114.50$ Thé
 ```
 
-### R54 — Un dictionnaire qui contient une liste *(fiche 9.4)*
+### R54 — Un dictionnaire qui contient une liste *(fiche [9.4](../Cours%2009/9.4%20-%20Listes%20de%20dictionnaires%20et%20donn%C3%A9es%20imbriqu%C3%A9es.md))*
 
 ```python
 etudiant = {"nom": "Léa", "notes": [78, 92, 85]}
@@ -970,7 +970,7 @@ moyenne = sum(etudiant["notes"]) / len(etudiant["notes"])
 print(f"{etudiant['nom']} : {moyenne:.1f}")       # Léa : 85.8
 ```
 
-### R55 — CSV ↔ liste de dictionnaires, à la main *(fiches 8.6, 9.4)*
+### R55 — CSV ↔ liste de dictionnaires, à la main *(fiches [8.6](../Cours%2008/8.6%20-%20Les%20fichiers%20CSV%20%C3%A0%20la%20main.md), [9.4](../Cours%2009/9.4%20-%20Listes%20de%20dictionnaires%20et%20donn%C3%A9es%20imbriqu%C3%A9es.md))*
 
 ```python
 def charger_produits(chemin):
@@ -1003,7 +1003,7 @@ def sauvegarder_produits(chemin, produits):
             fichier.write(f"{p['produit']},{p['prix']:.2f},{p['stock']}\n")
 ```
 
-### R56 — CSV ↔ liste de dictionnaires, avec `DictReader` / `DictWriter` *(fiche Outils : Module csv)*
+### R56 — CSV ↔ liste de dictionnaires, avec `DictReader` / `DictWriter` *(fiche [Outils : Module csv](../Outils/Fichiers%20CSV%20-%20Module%20csv.md))*
 
 ```python
 import csv
@@ -1046,7 +1046,7 @@ def sauvegarder_produits(chemin, produits):
 
 > 💡 L'exercice [Guichet bancaire avec dictionnaires](../Cours%2009/Exercices/Exercice%20-%20Guichet%20bancaire%20avec%20dictionnaires.md) compare les deux méthodes sur un vrai programme.
 
-### R57 — Sauvegarder et relire en JSON *(fiche 9.5, fiche Outils : Module json)*
+### R57 — Sauvegarder et relire en JSON *(fiche [9.5](../Cours%2009/9.5%20-%20Les%20dictionnaires%20en%20JSON.md), fiche [Outils : Module json](../Outils/Fichiers%20JSON%20-%20Module%20json.md))*
 
 ```python
 import json
